@@ -1,0 +1,18 @@
+{
+  "@context": {
+    "@vocab": "https://w3id.org/edc/v0.0.1/ns/"
+  },
+  "@type": "TransferRequest",
+  "connectorId": "provider-connector",
+  "counterPartyAddress": "https://provider-edc.example.com/protocol",
+  "contractId": "contract-agreement-keycloak-jwt-001",
+  "protocol": "dataspace-protocol-http",
+  "transferType": "HttpData-PUSH",
+  "dataDestination": {
+    "type": "HttpData",
+    "baseUrl": "https://consumer-app.example.com/api/jwt-push?correlationId=jwt-123",
+    "properties": {
+      "sinkCorrelationId": "jwt-123"
+    }
+  }
+}

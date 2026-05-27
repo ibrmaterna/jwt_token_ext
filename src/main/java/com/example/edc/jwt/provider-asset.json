@@ -1,0 +1,12 @@
+{
+  "@context": {
+    "@vocab": "https://w3id.org/edc/v0.0.1/ns/"
+  },
+  "@id": "asset-keycloak-jwt-001",
+  "@type": "Asset",
+  "properties": {
+    "name": "Keycloak JWT Token Asset",
+    "description": "Stellt ein zur Laufzeit von Keycloak geholtes JWT bereit",
+    "contenttype": "application/jwt"
+  }
+}

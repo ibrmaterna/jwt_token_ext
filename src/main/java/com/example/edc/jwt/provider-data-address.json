@@ -1,0 +1,12 @@
+{
+  "@context": {
+    "@vocab": "https://w3id.org/edc/v0.0.1/ns/"
+  },
+  "@type": "DataAddress",
+  "type": "KeycloakJwtSource",
+  "tokenUrl": "https://keycloak.provider.example/realms/demo/protocol/openid-connect/token",
+  "clientId": "edc-provider-client",
+  "clientSecret": "super-secret-value",
+  "scope": "openid",
+  "grantType": "client_credentials"
+}
